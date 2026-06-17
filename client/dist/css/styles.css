@@ -48,15 +48,15 @@
 .element-preview-popup .element-preview-title .icon {
     display: inline-block;
 
-    font-size: 1.5rem;
+    font-size: 2.1rem;
 
     margin-right: 0.76925rem;
 
-    line-height: 1.5rem;
+    line-height: 2.1rem;
 }
 
 .element-preview-popup .element-preview-title .icon::before {
-    line-height: 1.5rem;
+    line-height: 2.1rem;
 
     vertical-align: middle;
 }
