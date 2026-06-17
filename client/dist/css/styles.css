@@ -50,6 +50,8 @@
 }
 
 .element-preview-popup .element-preview-title {
+    display: flex;
+
     font-size: 1.25rem;
 }
 
@@ -67,4 +69,8 @@
     line-height: 2.1rem;
 
     vertical-align: middle;
+}
+
+.element-preview-popup .element-preview-title strong {
+    margin-top: 4px;
 }
