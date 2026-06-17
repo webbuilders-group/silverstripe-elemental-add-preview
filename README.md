@@ -12,7 +12,7 @@ Extension for dnadesign/silverstripe-elemental that adds a preview popup when ad
 
 ## Installation
 ```
-composer require silverstripe-elemental-add-preview
+composer require webbuilders-group/silverstripe-elemental-add-preview
 ```
 
 ## Configuration
