@@ -1,5 +1,6 @@
 import React, { useRef, useState } from 'react';
 import { Popover, PopoverBody } from 'reactstrap';
+import i18n from 'i18n';
 
 export default (ButtonComponent, parentTarget) => {
     return function ElementOptionButton(props) {
@@ -35,7 +36,7 @@ export default (ButtonComponent, parentTarget) => {
                         {(
                             props.preview_image ?
                                 <img src={props.preview_image} alt="Preview" width="242" loading="lazy" /> :
-                                <div className="element-preview-placeholder">No preview available</div>
+                                <div className="element-preview-placeholder">{i18n._t('WebbuildersGroup\\ElementalAddPreview\\ElementOptionButton.NO_PREVIEW', 'No preview available')}</div>
                         )}
 
                         <p className="element-preview-title">

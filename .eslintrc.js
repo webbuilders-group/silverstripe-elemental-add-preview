@@ -29,10 +29,14 @@ module.exports = {
         },
         'import/core-modules': [
             'lib/Injector',
+            'i18n',
         ],
         jsdoc: {
             mode: 'typescript',
         },
+    },
+    globals: {
+        ss: 'readonly',
     },
     rules: {
         quotes: ['error', 'single'],

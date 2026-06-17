@@ -8,6 +8,8 @@ SilverStripe\Core\Injector\Injector:
 SilverStripe\Admin\LeftAndMain:
   extra_requirements_css:
     - 'webbuilders-group/silverstripe-elemental-add-preview: client/dist/css/styles.css'
+  extra_requirements_i18n:
+    - 'webbuilders-group/silverstripe-elemental-add-preview: client/lang/'
   extra_requirements_javascript:
     - 'webbuilders-group/silverstripe-elemental-add-preview: client/dist/javascript/boot.js'
 
