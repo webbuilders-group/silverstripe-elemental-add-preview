@@ -24,6 +24,8 @@
     color: #43536d;
 
     width: 242px;
+    
+    border: 1px solid #e9f0f4;
 
     margin-bottom: 1rem;
 
@@ -37,6 +39,8 @@
     display: block;
 
     max-width: 100%;
+    
+    border: 1px solid #dbe0e9;
 
     margin-bottom: 1rem;
 }
