@@ -1,0 +1,13 @@
+---
+Name: elemental_add_preview
+---
+SilverStripe\Core\Injector\Injector:
+  DNADesign\Elemental\Services\ElementTypeRegistry:
+    class: 'WebbuildersGroup\ElementalAddPreview\Services\ElementTypeRegistry'
+
+SilverStripe\Admin\LeftAndMain:
+  extra_requirements_css:
+    - 'webbuilders-group/silverstripe-elemental-add-preview: client/dist/css/styles.css'
+  extra_requirements_javascript:
+    - 'webbuilders-group/silverstripe-elemental-add-preview: client/dist/javascript/boot.js'
+

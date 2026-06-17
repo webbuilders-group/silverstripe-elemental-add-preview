@@ -1,0 +1,62 @@
+
+
+.popover-option-set__button-container .popover-option-set__item {
+    width: 50%;
+}
+
+.popover-option-set__button-container .popover-option-set__item .popover-option-set__button {
+    width: 100%;
+}
+
+.popover-option-set__button-container :nth-child(2n+1) {
+    width: calc(50% - 0.76925rem);
+}
+
+.element-preview-popup {
+    width: 274px;
+}
+
+.element-preview-popup .element-preview-placeholder {
+    background: #e9f0f4;
+
+    display: flex;
+
+    color: #43536d;
+
+    width: 242px;
+
+    margin-bottom: 1rem;
+
+    aspect-ratio: 121 / 69;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.element-preview-popup img {
+    display: block;
+
+    max-width: 100%;
+
+    margin-bottom: 1rem;
+}
+
+.element-preview-popup .element-preview-title {
+    font-size: 1.25rem;
+}
+
+.element-preview-popup .element-preview-title .icon {
+    display: inline-block;
+
+    font-size: 1.5rem;
+
+    margin-right: 0.76925rem;
+
+    line-height: 1.5rem;
+}
+
+.element-preview-popup .element-preview-title .icon::before {
+    line-height: 1.5rem;
+
+    vertical-align: middle;
+}

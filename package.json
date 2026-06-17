@@ -1,0 +1,36 @@
+{
+  "name": "webbuilders-group-elemental-add-preview",
+  "version": "1.0.0",
+  "description": "",
+  "dependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "reactstrap": "9.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.17.8",
+    "@babel/preset-env": "^7.16.11",
+    "@babel/preset-react": "^7.16.7",
+    "babel-loader": "^10.0.0",
+    "eslint": "^8.44.0",
+    "eslint-config-airbnb": "^19.0.4",
+    "eslint-plugin-jsdoc": "^50.7.1",
+    "eslint-plugin-react": "^7.32.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "webpack": "^5.94.0",
+    "webpack-cli": "^7.0.3"
+  },
+  "bin": {
+    "webpack": "./node_modules/webpack/bin/webpack.js"
+  },
+  "engines": {
+    "node": "^22.0.0",
+    "npm": "^11.0.0"
+  },
+  "scripts": {
+    "build": "webpack --mode=\"production\" --bail",
+    "watch": "webpack --watch",
+    "lint": "eslint ."
+  },
+  "author": "Webbuilders Group"
+}
