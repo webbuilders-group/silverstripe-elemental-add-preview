@@ -13,7 +13,7 @@
 }
 
 .element-preview-popup {
-    width: 274px;
+    width: 276px;
 }
 
 .element-preview-popup .element-preview-placeholder {
@@ -30,6 +30,8 @@
     margin-bottom: 1rem;
 
     aspect-ratio: 121 / 69;
+    
+    box-sizing: content-box;
 
     align-items: center;
     justify-content: center;
@@ -43,6 +45,8 @@
     border: 1px solid #dbe0e9;
 
     margin-bottom: 1rem;
+    
+    box-sizing: content-box;
 }
 
 .element-preview-popup .element-preview-title {
